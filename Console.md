@@ -6,8 +6,6 @@ Commands can be divided up into 4 categories: Rendering (`r_`), Server (`sv_`), 
 
 ## Command List
 
-# Command List
-
 |Command|Summary|Run Permission|
 |-------|-------|--------------|
 |`r_antialiasing`|Changes the antialiasing mode|ClientOnly|
