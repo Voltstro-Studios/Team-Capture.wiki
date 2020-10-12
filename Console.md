@@ -2,6 +2,8 @@
 
 Team-Capture include a console system, you can open up the console using the `F1` key.
 
+There are two types of commands: Commands and ConVars. They are basically the same, except that ConVars are a single variable and are a bit more limiting, but are used exactly the same as a command.
+
 Commands can be divided up into 4 categories: Rendering (`r_`), Server (`sv_`), Client (`cl_`) and other. Some commands can only either be executed as a server, client or both.
 
 ## Command List
@@ -40,5 +42,12 @@ Commands can be divided up into 4 categories: Rendering (`r_`), Server (`sv_`), 
 |`echo`|Echos back what you type in|Both|
 |`asciiart`|Shows Team-Capture ascii art|Both|
 |`splashmessage`|Shows a random splash message|Both|
-|`name`|Sets the name|Both|
-|`test`|This is a test|Both|
+
+## ConVar List
+
+|Command|Summary|
+|-------|-------|
+|`cl_muzzleflashlighting`|Whether or not the muzzle flash will have lighting|
+|`cl_sway_amount`|Sets how much a gun will sway|
+|`cl_sway_enable`|Whether or not weapons will sway|
+|`name`|Sets the name|
