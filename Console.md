@@ -49,8 +49,6 @@ Commands can be divided up into 4 categories: Rendering (`r_`), Server (`sv_`), 
 
 ## ConVar List
 
-## ConVar List
-
 |Command|Summary|Graphics Only|
 |-------|-------|-------------|
 |`cl_muzzleflashlighting`|Whether or not the muzzle flash will have lighting|✔|
