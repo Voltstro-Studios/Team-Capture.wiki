@@ -8,46 +8,55 @@ Commands can be divided up into 4 categories: Rendering (`r_`), Server (`sv_`), 
 
 ## Command List
 
-|Command|Summary|Run Permission|
-|-------|-------|--------------|
-|`r_antialiasing`|Changes the antialiasing mode|ClientOnly|
-|`r_antialiasing_quality`|Changes the antialiasing quality|ClientOnly|
-|`r_resolution`|Set the resolution (width x height)|ClientOnly|
-|`r_refreshrate`|Sets the refresh rate|ClientOnly|
-|`r_screenmode`|Sets the screen mode|ClientOnly|
-|`r_motionblur_enabled`|Enables or disables motion blur|ClientOnly|
-|`r_motionblur_intensity`|Changes the motion blur intensity|ClientOnly|
-|`r_motionblur_clamp`|Changes the motion blur clamp|ClientOnly|
-|`r_bloom_enabled`|Enables or disables bloom|ClientOnly|
-|`r_bloom_threshold`|Changes the bloom threshold|ClientOnly|
-|`r_bloom_intensity`|Changes the bloom intensity|ClientOnly|
-|`r_vignette_enabled`|Enables or disables vignette|ClientOnly|
-|`r_vignette_intensity`|Changes the vignette intensity|ClientOnly|
-|`r_vignette_smoothness`|Changes the vignette smoothness|ClientOnly|
-|`scene`|Loads a scene|Both|
-|`cl_showpos`|Shows info about position data|ClientOnly|
-|`sv_damage`|Damages a player|ServerOnly|
-|`players`|Gets a list of all the players|Both|
-|`connect`|Connects to a server|ClientOnly|
-|`disconnect`|Disconnect from the current game|Both|
-|`startserver`|Starts a server|ClientOnly|
-|`gamename`|Sets the game name|ServerOnly|
-|`sv_address`|Sets the server's address|ServerOnly|
-|`exec`|Executes a file|Both|
-|`help`|Shows a list of all the commands|Both|
-|`version`|Shows Team-Capture's current version|Both|
-|`console`|Toggles the console|Both|
-|`console_scale`|Changes the console's text scale|Both|
-|`quit`|Quits the game|Both|
-|`echo`|Echos back what you type in|Both|
-|`asciiart`|Shows Team-Capture ascii art|Both|
-|`splashmessage`|Shows a random splash message|Both|
+|Command|Summary|Run Permission|Graphics Only|
+|-------|-------|--------------|-------------|
+|`r_antialiasing`|Changes the antialiasing mode|ClientOnly|✔|
+|`r_antialiasing_quality`|Changes the antialiasing quality|ClientOnly|✔|
+|`r_resolution`|Set the resolution (width x height)|ClientOnly|✔|
+|`r_refreshrate`|Sets the refresh rate|ClientOnly|✔|
+|`r_screenmode`|Sets the screen mode|ClientOnly|✔|
+|`r_shadow_distance`|Sets the distance of the shadows|ClientOnly|✔|
+|`r_shadow_cascades`|Sets the shadow cascades|ClientOnly|✔|
+|`r_render_scale`|Sets the render scale|ClientOnly|✔|
+|`r_msaa_quality`|Sets the msaa quality|ClientOnly|✔|
+|`r_hdr`|Sets HDR|ClientOnly|✔|
+|`r_motionblur_enabled`|Enables or disables motion blur|ClientOnly|✔|
+|`r_motionblur_intensity`|Changes the motion blur intensity|ClientOnly|✔|
+|`r_motionblur_clamp`|Changes the motion blur clamp|ClientOnly|✔|
+|`r_bloom_enabled`|Enables or disables bloom|ClientOnly|✔|
+|`r_bloom_threshold`|Changes the bloom threshold|ClientOnly|✔|
+|`r_bloom_intensity`|Changes the bloom intensity|ClientOnly|✔|
+|`r_vignette_enabled`|Enables or disables vignette|ClientOnly|✔|
+|`r_vignette_intensity`|Changes the vignette intensity|ClientOnly|✔|
+|`r_vignette_smoothness`|Changes the vignette smoothness|ClientOnly|✔|
+|`scene`|Loads a scene|Both|❌|
+|`sv_damage`|Damages a player|ServerOnly|❌|
+|`players`|Gets a list of all the players|Both|❌|
+|`connect`|Connects to a server|ClientOnly|❌|
+|`disconnect`|Disconnect from the current game|Both|❌|
+|`startserver`|Starts a server|ClientOnly|❌|
+|`gamename`|Sets the game name|ServerOnly|❌|
+|`sv_address`|Sets the server's address|ServerOnly|❌|
+|`exec`|Executes a file|Both|❌|
+|`help`|Shows a list of all the commands|Both|❌|
+|`version`|Shows Team-Capture's current version|Both|❌|
+|`console`|Toggles the console|Both|❌|
+|`console_scale`|Changes the console's text scale|Both|❌|
+|`quit`|Quits the game|Both|❌|
+|`echo`|Echos back what you type in|Both|❌|
+|`asciiart`|Shows Team-Capture ascii art|Both|❌|
+|`splashmessage`|Shows a random splash message|Both|❌|
 
 ## ConVar List
 
-|Command|Summary|
-|-------|-------|
-|`cl_muzzleflashlighting`|Whether or not the muzzle flash will have lighting|
-|`cl_sway_amount`|Sets how much a gun will sway|
-|`cl_sway_enable`|Whether or not weapons will sway|
-|`name`|Sets the name|
+## ConVar List
+
+|Command|Summary|Graphics Only|
+|-------|-------|-------------|
+|`cl_muzzleflashlighting`|Whether or not the muzzle flash will have lighting|✔|
+|`cl_sway_amount`|Sets how much a gun will sway|✔|
+|`cl_sway_enable`|Whether or not weapons will sway|✔|
+|`cl_debugmenu`|Shows the debug menu|✔|
+|`name`|Sets the name|✔|
+|`cl_showpos`|Shows the position and other stuff like that of the player|✔|
+
