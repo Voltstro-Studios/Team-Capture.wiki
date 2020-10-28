@@ -8,6 +8,11 @@ Commands can be divided up into 4 categories: Rendering (`r_`), Server (`sv_`), 
 
 ## Command List
 
+- **Command** - The command that you input into the console
+- **Summary** - A quick summary on what the command does
+- **Run Permission** - Can this command only be executed on the client, server or can it be run on both
+- **Graphics Only** -- If true then this command WON'T be added if the game is running in headless/server mode.
+
 |Command|Summary|Run Permission|Graphics Only|
 |-------|-------|--------------|-------------|
 |`r_antialiasing`|Changes the antialiasing mode|ClientOnly|✔|
