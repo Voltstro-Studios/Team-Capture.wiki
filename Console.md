@@ -17,6 +17,7 @@ Commands can be divided up into 4 categories: Rendering (`r_`), Server (`sv_`), 
 |-------|-------|--------------|-------------|
 |`r_antialiasing`|Changes the antialiasing mode|ClientOnly|✔|
 |`r_antialiasing_quality`|Changes the antialiasing quality|ClientOnly|✔|
+|`cl_fov`|FOV of the camera|ClientOnly|✔|
 |`r_resolution`|Set the resolution (width x height)|ClientOnly|✔|
 |`r_refreshrate`|Sets the refresh rate|ClientOnly|✔|
 |`r_screenmode`|Sets the screen mode|ClientOnly|✔|
@@ -45,8 +46,8 @@ Commands can be divided up into 4 categories: Rendering (`r_`), Server (`sv_`), 
 |`exec`|Executes a file|Both|❌|
 |`help`|Shows a list of all the commands|Both|❌|
 |`version`|Shows Team-Capture's current version|Both|❌|
-|`console`|Toggles the console|Both|❌|
-|`console_scale`|Changes the console's text scale|Both|❌|
+|`console`|Toggles the console|Both|✔|
+|`console_scale`|Changes the console's text scale|Both|✔|
 |`quit`|Quits the game|Both|❌|
 |`echo`|Echos back what you type in|Both|❌|
 |`asciiart`|Shows Team-Capture ascii art|Both|❌|
@@ -55,11 +56,12 @@ Commands can be divided up into 4 categories: Rendering (`r_`), Server (`sv_`), 
 ## ConVar List
 
 |Command|Summary|Graphics Only|
-|-------|-------|-------------|
+|-------|-------|--------------|
 |`cl_muzzleflashlighting`|Whether or not the muzzle flash will have lighting|✔|
 |`cl_sway_amount`|Sets how much a gun will sway|✔|
 |`cl_sway_enable`|Whether or not weapons will sway|✔|
 |`cl_debugmenu`|Shows the debug menu|✔|
 |`name`|Sets the name|✔|
 |`cl_showpos`|Shows the position and other stuff like that of the player|✔|
+
 
