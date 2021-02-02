@@ -13,8 +13,8 @@ Commands can be divided up into 4 categories: Rendering (`r_`), Server (`sv_`), 
 - **Run Permission** - Can this command only be executed on the client, server or can it be run on both
 - **Graphics Only** - If true then this command WON'T be added if the game is running in headless/server mode.
 
-|Command|Summary|Run Permission|Graphics Only|
-|-------|-------|--------------|-------------|
+|Command|Summary|Run Permission	|Graphics Only|
+|-------|-------|---------------|-------------|
 |`r_antialiasing`|Changes the antialiasing mode|ClientOnly|✔|
 |`r_antialiasing_quality`|Changes the antialiasing quality|ClientOnly|✔|
 |`cl_fov`|FOV of the camera|ClientOnly|✔|
@@ -39,29 +39,40 @@ Commands can be divided up into 4 categories: Rendering (`r_`), Server (`sv_`), 
 |`sv_damage`|Damages a player|ServerOnly|❌|
 |`players`|Gets a list of all the players|Both|❌|
 |`connect`|Connects to a server|ClientOnly|❌|
-|`disconnect`|Disconnect from the current game|Both|❌|
 |`startserver`|Starts a server|ClientOnly|❌|
 |`gamename`|Sets the game name|ServerOnly|❌|
 |`sv_address`|Sets the server's address|ServerOnly|❌|
+|`stop`|Stops the current game, whether that is disconnecting or stopping the server|Both|❌|
 |`exec`|Executes a file|Both|❌|
 |`help`|Shows a list of all the commands|Both|❌|
 |`version`|Shows Team-Capture's current version|Both|❌|
 |`console`|Toggles the console|Both|✔|
-|`console_scale`|Changes the console's text scale|Both|✔|
 |`quit`|Quits the game|Both|❌|
 |`echo`|Echos back what you type in|Both|❌|
 |`asciiart`|Shows Team-Capture ascii art|Both|❌|
 |`splashmessage`|Shows a random splash message|Both|❌|
+|`exception`|Manually causes an exception|Both|❌|
+|`exception_async`|Manually causes an exception (Async)|Both|❌|
 
 ## ConVar List
 
 |Command|Summary|Graphics Only|
-|-------|-------|--------------|
+|-------|-------|-------------|
 |`cl_muzzleflashlighting`|Whether or not the muzzle flash will have lighting|✔|
 |`cl_sway_amount`|Sets how much a gun will sway|✔|
 |`cl_sway_enable`|Whether or not weapons will sway|✔|
 |`cl_debugmenu`|Shows the debug menu|✔|
 |`name`|Sets the name|✔|
 |`cl_showpos`|Shows the position and other stuff like that of the player|✔|
+|`cl_log_debug`|Logs debug messages|❌|
+|`cl_motd`|Set what MOTD mode to use on the client|✔|
+|`sv_pingfrequency`|How often will the server ping the clients|❌|
+|`sv_gamename`|Sets the game name|❌|
+|`sv_maxplayers`|How many players do we support|❌|
+|`sv_scene`|Sets what scene to use on the server|❌|
+|`sv_motd`|Set what MOTD mode to use on the server|❌|
+|`console_scale`|Sets the console's scale|✔|
+|`console_log_debug`|Shows debug logs in the console|✔|
+
 
 
