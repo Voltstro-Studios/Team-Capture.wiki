@@ -5,7 +5,10 @@ Here is a list of launch arguments Team-Capture adds. All launch arguments start
 |Argument|
 |--------|
 |`debugmenu`|
+|`novid`|
 |`name`|
+|`language`|
+|`closeserveronfirstclientdisconnect`|
 |`gamename`|
 |`maxplayers`|
 |`scene`|
