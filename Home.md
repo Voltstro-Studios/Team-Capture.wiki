@@ -1,4 +1,4 @@
-![Header](https://github.com/Voltstro-Studios/Team-Capture/blob/master/tc-logo.png)
+![Header](https://github.com/Voltstro-Studios/Team-Capture/blob/master/media/tc-logo.png)
 
 # Team Capture Wiki
 [![License](https://img.shields.io/github/license/Voltstro-Studios/Team-Capture.svg)](/LICENSE)
